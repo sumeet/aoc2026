@@ -1,0 +1,11 @@
+name = "day01"
+defaultTargets = ["day01"]
+
+[[require]]
+name = "batteries"
+scope = "leanprover-community"
+rev = "6146ca7b8e5d5b63e3a81200caee4a61ee105f9c"
+
+[[lean_exe]]
+name = "day01"
+root = "Main"
